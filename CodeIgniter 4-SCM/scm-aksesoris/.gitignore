@@ -1,0 +1,47 @@
+#-------------------------
+# Operating Specific Junk Files
+#-------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+#-------------------------
+# Environment Files
+#-------------------------
+.env
+env
+.vagrant
+Vagrantfile
+
+#-------------------------
+# Temporary Files & Uploads
+#-------------------------
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+/writable/debugbar/*
+!/writable/debugbar/index.html
+
+# Ignore uploads except the structure
+/public/uploads/*
+!/public/uploads/.gitignore
+!/public/uploads/.htaccess
+!/public/uploads/index.html
+
+#-------------------------
+# Composer & NPM
+#-------------------------
+vendor/
+node_modules/
+
+#-------------------------
+# IDE / Development Files
+#-------------------------
+.idea/
+*.iml
+.vscode/
