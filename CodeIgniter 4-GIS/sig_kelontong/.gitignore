@@ -1,0 +1,64 @@
+#-------------------------
+# Operating Specific Junk Files
+#-------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+#-------------------------
+# Environment Files
+#-------------------------
+.env
+.env.backup
+.env.production
+.vagrant
+Vagrantfile
+
+#-------------------------
+# Temporary Files / Logs
+#-------------------------
+/writable/cache/*
+!/writable/cache/index.html
+
+/writable/logs/*
+!/writable/logs/index.html
+
+/writable/session/*
+!/writable/session/index.html
+
+/writable/uploads/*
+!/writable/uploads/index.html
+
+/writable/debugbar/*
+!/writable/debugbar/index.html
+
+php_errors.log
+
+#-------------------------
+# Uploaded Assets (Keamanan Data)
+#-------------------------
+/public/foto/*
+!/public/foto/index.html
+!/public/foto/default.jpg
+!/public/foto/default.png
+
+#-------------------------
+# Test Files
+#-------------------------
+/tests/coverage*
+/phpunit
+/phpunit.xml
+
+#-------------------------
+# Composer & Node
+#-------------------------
+vendor/
+node_modules/
+
+#-------------------------
+# IDE / Development Files
+#-------------------------
+.idea/
+.vscode/
+*.iml
+*.sublime-workspace

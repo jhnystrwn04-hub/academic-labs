@@ -1,0 +1,40 @@
+# Dependencies
+vendor/
+node_modules/
+
+# Environment
+.env
+env
+
+# CI4 writable
+cache/
+logs/
+session/
+debugbar/
+uploads/
+
+# Template assets besar - Stisla
+**/stisla*/
+stisla-1-2.2.0/
+
+# Template assets besar - Purple Admin & template lainnya
+**/public/assets/src/
+**/public/assets/vendors/
+**/public/assets/images/
+**/public/assets/fonts/
+**/public/assets/js/
+**/public/assets/dist/
+**/public/assets/css/
+**/public/assets/*.zip
+**/public/assets/*.json
+
+# File utilitas sementara
+fix_emoji.php
+fix_encoding.php
+remove_bom.php
+truncate_data.php
+truncate_pure.php
+
+# OS
+.DS_Store
+Thumbs.db

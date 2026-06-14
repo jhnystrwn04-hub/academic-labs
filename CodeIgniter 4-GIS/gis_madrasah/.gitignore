@@ -1,0 +1,48 @@
+#-------------------------
+# Environment Files
+#-------------------------
+.env
+.env.*
+.vagrant
+Vagrantfile
+
+#-------------------------
+# Temporary Files / Uploads
+#-------------------------
+/writable/cache/*
+!/writable/cache/index.html
+
+/writable/logs/*
+!/writable/logs/index.html
+
+/writable/session/*
+!/writable/session/index.html
+
+/writable/uploads/*
+!/writable/uploads/index.html
+
+/writable/debugbar/*
+!/writable/debugbar/index.html
+
+# Abaikan foto upload kecuali default.jpg
+/public/foto/*
+!/public/foto/index.html
+!/public/foto/default.jpg
+
+php_errors.log
+
+#-------------------------
+# Composer Dependencies
+#-------------------------
+/vendor/
+
+#-------------------------
+# OS / IDE Files
+#-------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.sublime-workspace
+*.sublime-project

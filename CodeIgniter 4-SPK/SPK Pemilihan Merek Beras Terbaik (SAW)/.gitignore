@@ -1,0 +1,83 @@
+#-------------------------
+# OS Junk Files
+#-------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+*~
+.directory
+.Trash-*
+
+#-------------------------
+# Environment Files (SANGAT PENTING)
+#-------------------------
+.env
+.env.backup
+.env.production
+.vagrant
+Vagrantfile
+
+#-------------------------
+# Framework / Temp Files
+#-------------------------
+/writable/cache/*
+!/writable/cache/index.html
+!/writable/cache/.gitkeep
+
+/writable/logs/*
+!/writable/logs/index.html
+!/writable/logs/.gitkeep
+
+/writable/session/*
+!/writable/session/index.html
+!/writable/session/.gitkeep
+
+/writable/uploads/*
+!/writable/uploads/index.html
+!/writable/uploads/.gitkeep
+
+/writable/debugbar/*
+!/writable/debugbar/index.html
+!/writable/debugbar/.gitkeep
+
+php_errors.log
+
+#-------------------------
+# Tests & Coverage
+#-------------------------
+/tests/coverage*
+/phpunit
+
+#-------------------------
+# Vendor / Dependencies
+#-------------------------
+vendor/
+node_modules/
+
+#-------------------------
+# Public Uploads
+#-------------------------
+/public/uploads/*
+!/public/uploads/.gitkeep
+!/public/uploads/index.html
+
+#-------------------------
+# IDE / Editor Files
+#-------------------------
+.idea/
+*.iml
+.vscode/
+*.sublime-workspace
+*.sublime-project
+.php-version
+.phpintel

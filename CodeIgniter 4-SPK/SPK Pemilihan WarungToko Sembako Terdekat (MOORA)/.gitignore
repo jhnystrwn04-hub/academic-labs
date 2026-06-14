@@ -1,0 +1,47 @@
+#-------------------------
+# Environment Files
+#-------------------------
+.env
+.env.backup
+.env.testing
+
+#-------------------------
+# OS & Editor Files
+#-------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+#-------------------------
+# Composer
+#-------------------------
+/vendor/
+composer.lock
+
+#-------------------------
+# Temporary, Cache, & Logs
+#-------------------------
+/writable/cache/*
+!/writable/cache/index.html
+
+/writable/logs/*
+!/writable/logs/index.html
+*.log
+
+/writable/session/*
+!/writable/session/index.html
+
+/writable/uploads/*
+!/writable/uploads/index.html
+
+/writable/debugbar/*
+!/writable/debugbar/index.html
+
+#-------------------------
+# Test Files
+#-------------------------
+/phpunit
+/tests/coverage*
